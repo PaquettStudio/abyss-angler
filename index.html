@@ -1,19 +1,4 @@
 <!DOCTYPE html>
-<!--
-  ĂSTA E ORIGINALUL. Copia care se urcă online e Store/site/index.html.
-  Schimbi aici, apoi copiezi peste ea. Vezi Store/HOST-PRIVACY-POLICY.md.
-
-  Rescris 14 aug 2026: versiunea de iOS ARE reclame (Unity LevelPlay), deci
-  secțiunile 1 și 4 nu mai puteau spune „fără reclame, fără terți". Politica
-  acoperă acum AMBELE platforme și spune adevărul pentru fiecare: Google Play
-  = fără reclame (build-ul din review), App Store = reclame opționale cu
-  recompensă. Se republică ÎNAINTE de Submit for Review pe iOS.
-
-  Rescris 27 sept 2026, pentru 2.0: Android ARE acum reclame (aceeași
-  LevelPlay), jocul întreabă de reclamele personalizate (`ConsimtReclame`,
-  pe ambele platforme), iar prietenii sunt porniți (cadourile nu). Se
-  republică ÎNAINTE ca 2.0 să iasă din testarea internă.
--->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -52,114 +37,205 @@
 <body>
 
 <h1>Privacy Policy</h1>
-<p class="sub">Abyss Angler &middot; Paquett Studio &middot; Last updated 12 October 2026</p>
+<p class="sub">Abyss Angler &middot; PAQUETT STUDIO LTD &middot; Effective and last updated 16 December 2026</p>
 
 <p>This policy explains what happens to information when you play <strong>Abyss Angler</strong>
-(<code>com.paquettstudio.abyssangler</code>), published by Paquett Studio. It is written to be read,
+(<code>com.paquettstudio.abyssangler</code>), published by PAQUETT STUDIO LTD. It is written to be read,
 not to be skimmed past.</p>
 
+<p><strong>Who is responsible for your data.</strong> The controller of the information described here is
+<strong>PAQUETT STUDIO LTD</strong>, a private limited company registered in Northern Ireland (company number NI743931), registered office 5 Edfield Park, Fivemiletown, Northern Ireland, BT75&nbsp;0QN. How to reach us is in section&nbsp;11; why we may use each kind of information is in
+section&nbsp;12; your rights, and how to complain, are in section&nbsp;13.</p>
+
 <div class="box">
-  <strong>The short version:</strong> we never ask for your email, your name, your location or
-  your contacts. The game sends us <strong>anonymous usage counts</strong> — things like
-  “someone reached 500&nbsp;m” — tied to a random number generated on your device and to nothing
-  else, and you can switch them off — see section&nbsp;1. An <strong>account</strong>
-  is created only if you tap <em>“Keep a copy of my progress”</em>, and you can delete it from
-  inside the game whenever you like. <strong>Purchases</strong> are handled by Apple and Google —
-  we never see your card. Both versions can show optional <strong>reward adverts</strong>; the
-  partner that serves them processes some technical device information, and they are personalised
-  only if you say yes when the game asks you — both described in section&nbsp;4.
+  <strong>The short version:</strong> we never ask for your email, your real name, your location or
+  your contacts. The game sends us <strong>usage counts</strong> — things like
+  “someone reached 500&nbsp;m” — under a random number generated on your device, and you can switch
+  them off (section&nbsp;1). Every copy of the game also asks our server for its current settings
+  and for the time, and from that request we work out your <strong>country</strong>. An
+  <strong>account</strong> on our server is created only when you ask for something that needs one:
+  when you open the <em>Friends</em> screen, redeem a gift code or choose to keep a copy of your
+  progress. Once you have one, a backup of your save, including the game’s
+  own record of your purchases, is uploaded automatically, and you can delete the account from
+  inside the game. <strong>Purchases</strong> are handled by Apple and Google — we never see your
+  card. Optional <strong>reward adverts</strong> are served by Unity LevelPlay, and they are
+  personalised only if you allow it (section&nbsp;4).
 </div>
 
 <h2>1. Information we collect</h2>
-<p>We never ask for your <strong>email address, phone number, password, location, contacts,
-photos, camera, microphone or files</strong>. The game requests none of those permissions and has
-no way to read any of it. There is no advertising profile of you, and we sell nothing to anyone.</p>
+<p>We never ask for your <strong>email address, phone number, password, real name, location,
+contacts, photos, camera, microphone or files</strong>. The game requests none of those permissions
+and has no way to read any of it. We keep no advertising profile of you, and we sell nothing to
+anyone.</p>
 
-<p>Two things do leave your device. One happens by default and is anonymous; the other happens only
-if you ask for it.</p>
+<p>Our server receives three kinds of things from the game: a request for the game settings and the
+time, usage counts and, only if you create one, your account. What advertising and store partners
+receive is described in sections&nbsp;4 and&nbsp;6.</p>
 
-<h3>Anonymous usage counts</h3>
+<h3>Game settings and the time</h3>
+
+<p>When the game starts, and each time you come back to it from the background, it asks our server
+for the current game settings: rules, prices and event dates (the game takes a new set at most once
+an hour). It also reads the time from the server’s reply, so that waiting times in the game cannot be
+shortened by moving your phone’s clock forward. As with any internet request, our server sees your
+IP address in order to answer it; our host works out your <strong>two-letter country code</strong>
+from it and sends that back, and the game keeps it on your phone to show the right prices and
+events. The server does not save the address or the country for this request. This request is made
+for every player, <strong>whether or not the usage counts are on and whether or not you have an
+account</strong>; the only way to avoid it is to play without a connection. If you have an account,
+this request also carries your account’s sign-in token, as every request from the game does; our
+server does not use it here.</p>
+
+<h3>Usage counts</h3>
 
 <p>To know which parts of the game work and where people get stuck, the game sends us small
 counted events — for example <em>“a player finished the tutorial”</em>, <em>“a player reached
 500&nbsp;m”</em>, <em>“a reward advert was watched”</em>. Each one carries the name of the event,
-the time, sometimes a number (a depth, a level), the game version and whether the device is iOS or
-Android.</p>
+the time, sometimes a number (a depth, a level) or a short label (the name of a fish, a screen, a
+shop item, an advert button), the game version and whether the device is iOS or Android. Counting
+starts only after you have passed the welcome screen. The counts include:</p>
+<ul>
+  <li>how you play: first steps, dives, upgrades, events, screens opened;</li>
+  <li>at most once a day, a short progress snapshot: level, deepest dive, number of dives, days
+      played, Black Pearl balance, number of adverts watched and a few play labels (such as “new”,
+      “active” or “stuck”);</li>
+  <li>which version of a rule your installation was given, when we compare two;</li>
+  <li>once, that the game asked the store to show its rating window (section&nbsp;4);</li>
+  <li>adverts: offered, watched to the end, or failed to load (with an error code);</li>
+  <li>the shop: items viewed or tapped; when a purchase is started, cancelled or fails, and for
+      which product; and when a season pass is unlocked. No price, receipt, card or payment detail
+      is included;</li>
+  <li>on Android, whether you allowed notifications;</li>
+  <li>once per installation, a few technical details about the device: its model, the
+      operating-system version (without the build number), the screen resolution and density, the
+      system language, the amount of memory and the time zone. We use them to see which phones the
+      game struggles on.</li>
+</ul>
+<p>With the counts, our server records the two-letter country code worked out from your
+connection.</p>
 
-<p>They are grouped under a <strong>random identifier created on your device the first time you
-play</strong>. It is not your advertising ID, not your device serial number, and not linked to your
-name, your account or your purchases. We cannot work backwards from it to a person, and it
-disappears when you uninstall the game or delete your account.</p>
+<p>The counts are grouped under a <strong>random identifier created on your device</strong>. It is
+not your advertising ID and not your device serial number, and our database keeps nothing that
+links it to your name, your account or your store account. If you have an account, these requests
+carry your account’s sign-in token too; our server does not read it for the counts. The identifier
+is removed from your device when you uninstall the game, and replaced if you delete your account.
+Counts already sent stay on our server under the old identifier (see section&nbsp;7).</p>
 
 <p><strong>You can turn this off.</strong> Open <em>Settings&nbsp;› Privacy&nbsp;› Usage
-statistics</em> in the game and switch it to OFF. Nothing is sent from that moment, and anything
-waiting to be sent is discarded. The game plays exactly the same either way, and we do not ask
-again.</p>
-
-<p>If your copy of the game does not show that switch yet, it arrives in the next update.
-Uninstalling the game also stops the counts at once and takes the identifier with it, on any
-version.</p>
+statistics</em> in the game and switch it to OFF. The game sends one last message saying that
+statistics were switched off; after that no counts are sent, and anything that was waiting to be
+sent is discarded. The game plays exactly the same either way, and we do not ask again.</p>
 
 <h3>An account</h3>
 
 <p>An account exists so that your progress survives a lost or replaced phone, and so that you can
-have friends in the game. It is created the first time you open the Friends screen, or when you
-tap <em>“Keep a copy of my progress”</em> on the Account screen — not at first launch, not in the
-background, not as a condition of playing. If you never do either, no account is ever created and
-nothing about you is stored anywhere but your own device.</p>
+have friends in the game.</p>
+
+<p>We only create an account for you when you ask for something that needs one: when you open the
+<em>Friends</em> screen, redeem a gift code, or choose to keep a copy of your progress
+(<em>“Keep a copy of my progress”</em> on the <em>Account</em> screen). Starting the game, fishing,
+or opening the Harbour to collect a letter or mail never creates an account, and an account is never
+a condition of playing. If you already have an account and your phone’s sign-in has expired, the game
+signs the same account in again; that does not create a new one.</p>
 
 <p>When you do create one, the account holds:</p>
 <ul>
   <li>a random player identifier we generate (for example <code>p_4f9c…</code>);</li>
-  <li>a one-way hash of a random key your device creates the first time it registers. It is not
-      your device's advertising ID or serial number, we cannot reverse it, and it identifies the
+  <li>one-way hashes of a random key your device creates the first time it registers and of your
+      sign-in token. The key is not your device’s advertising ID or serial number; it identifies the
       installation rather than you;</li>
   <li>a friend code — eight characters, generated by us, that you can give to people;</li>
   <li>an invite code — six characters, generated by us, that you can share with someone new; and,
-      if you joined with someone else's invite code, which player invited you and whether the
+      if you joined with someone else’s invite code, which player invited you and whether the
       invitation reward has been paid;</li>
   <li>your captain name, if you have set one, and the portrait you chose;</li>
-  <li>a small summary of your play: level, deepest dive, how many species you have logged, how
-      many achievements you have earned, your current vessel and title, and catch counts;</li>
-  <li>the date of your last visit.</li>
+  <li>a small summary of your play: level, deepest dive, species logged, how many of the game’s own
+      achievements you have earned, your current vessel and title, catch counts and how many
+      buildings stand on your island;</li>
+  <li>a short summary of your island: which buildings stand, which landmarks you have uncovered
+      and what the kiln is making;</li>
+  <li>your two-letter country code, a running count of the requests your phone has made to our
+      server, when you were first and last seen, and whether you are in the game right now;</li>
+  <li>your friends and pending friend requests, rewards waiting for you, gift codes you have
+      redeemed, transfer codes you create to move to a new phone (each works for one hour), and a
+      count of wrong friend codes typed, to stop guessing;</li>
+  <li>for each purchase the game has recorded, a one-way fingerprint of the store’s transaction
+      reference, which account paid for it (if known), which account holds it and whether it has
+      already passed to another account, so that one purchase cannot be given to two accounts;</li>
+  <li>if your account moves to another phone, a one-way hash of the old phone’s key and the time of
+      the move, so that the old phone can be told.</li>
 </ul>
 
-<p>If you give your friend code to someone and they add you, they can see your captain name, your
-portrait and that summary of play. Entering someone's invite code works the same way: you and
-that player become friends and can see each other's captain name, portrait and summary of play.
-Nobody else can, and there is no public list of players.</p>
+<p>When someone enters your friend code, you receive a friend request. As soon as the request is
+sent, each of you can see the other’s captain name, portrait and summary of play. If you accept, you
+appear in each other’s friends list, including whether you are in the game now or when you were last
+seen. Entering someone’s invite code makes the two of you friends straight away, with the same
+information visible. This version of the game does not show a friend’s island, but our server keeps
+the summary of your island with your account and will give it to the people on your friends list.
+There is no public list of players.</p>
 
-<p>If you also turn on progress backup, a copy of your save (the same data described in
-section&nbsp;2) is stored with the account so that a new phone can pick it up.</p>
+<h3>The saved copy of your progress</h3>
+
+<p><strong>Once you have an account, a backup copy of your save</strong> (the data described in
+section&nbsp;2, including the record of your purchases) <strong>is uploaded
+automatically</strong> from time to time while you play and when you leave the game, so that a new
+phone can pick it up. You can switch this off on the <em>Account</em> screen (<em>Automatic
+backup</em>). Switching it off does not remove a copy already made; deleting the account does
+(section&nbsp;3). Without an account, no copy is made. Our server does not read your save, except
+for two numbers: your level and your deepest dive. It shows them to you when you have to choose
+between two saves, and it uses your level for the reward of the invitation code.</p>
+
+<p>One phone at a time writes the copy. If the progress on your phone and the saved copy are
+different, the game shows you both and <strong>you choose</strong> which one to keep; nothing is
+picked for you.</p>
+
+<p><strong>Earlier copies.</strong> So that a mistake can be undone, our server sets a save aside
+for up to <strong>30&nbsp;days</strong>:</p>
+<ul>
+  <li>the saved copy, when you replace it with your phone’s progress, when your account moves to
+      another phone, or when this version of the game first writes over a copy made by an older
+      version;</li>
+  <li>your phone’s progress, when you replace it with the saved copy. The game uploads it for this
+      purpose, even if automatic backup is off.</li>
+</ul>
+<p>We keep at most 10 such earlier copies for each account. The game cannot bring them back by
+itself; write to us (section&nbsp;11) if you need one recovered. After 30&nbsp;days a copy can no
+longer be recovered, and it is erased from our database the next time the server receives a backup
+or an earlier copy from any player. Deleting the account erases them straight away.</p>
 
 <p>When the game loads or shows an advert, the advertising partner receives some technical
-information directly from your device — see section&nbsp;4. That data goes to them, not to us; we
-never see it and could not identify you from it.</p>
+information directly from your device — see section&nbsp;4.</p>
 
-<p><strong>Both versions are playable offline.</strong> The game contacts our server for two things
-only: the usage counts, if you have left them on, and your account, if you created one. With the
-counts off and no account, it never contacts us at all.</p>
+<p><strong>The game is playable offline.</strong> With the usage counts off and no account, the
+only thing it asks our server for is the game settings and the time.</p>
 
 <h2>2. Information stored on your device</h2>
-<p>The game saves your progress locally, using your device's standard app storage. Unless you have
-created an account and turned on backup, this data never leaves your device and is never readable
-by us. It consists only of:</p>
+<p>The game saves your progress locally, using your device’s standard app storage. The save itself is
+uploaded only if you have an account: by the automatic backup, by the backup button, or when you
+choose between your phone’s progress and the saved copy (section&nbsp;1). Everything else the game
+sends is described in sections&nbsp;1 and&nbsp;6. The save consists of:</p>
 <table>
   <tr><th>What is saved</th><th>Examples</th></tr>
   <tr><td>Your progress</td>
-      <td>Level, experience, coins, pearls, materials, upgrades, research, vessel</td></tr>
+      <td>Level, experience, coins, pearls, materials, upgrades, research, vessel, your island</td></tr>
   <tr><td>Your collection</td>
       <td>Which fish you have caught and your best catch of each species</td></tr>
   <tr><td>Your choices</td>
-      <td>Captain name, chosen portrait, equipped title, sound and graphics settings</td></tr>
+      <td>Captain name, chosen portrait, equipped title and cosmetics</td></tr>
   <tr><td>Daily state</td>
-      <td>Quest progress, streak counter, Deep Scans remaining, tutorial position</td></tr>
+      <td>Quest and event progress, daily limits, tutorial position, when the game last asked for a store rating</td></tr>
+  <tr><td>Your purchases</td>
+      <td>What you own, store transaction references (with the product, the time and the account of
+      each purchase), how many purchases you made, the amount of the last and the largest one and
+      when the last one was</td></tr>
+  <tr><td>Gift codes</td><td>Which gift codes you have used</td></tr>
 </table>
+<p>Settings that belong to the phone, such as sound, graphics, language, the automatic-backup switch
+and your advert choice, stay on the phone and are not part of the backup.</p>
 
 <p>The captain name is text you type yourself. If you have no account it stays on your device. If
-you have one, it is stored with the account and shown to people you add as friends — so it is the
-one field worth choosing with that in mind. If you type your real name, it stays as private as
-anything else on your phone until you create an account.</p>
+you have one, it is stored with the account and shown to friends and to people you exchange friend
+requests with — so it is the one field worth choosing with that in mind.</p>
 
 <h2 id="delete">3. Deleting your data</h2>
 <p><strong>On your device:</strong></p>
@@ -170,36 +246,72 @@ anything else on your phone until you create an account.</p>
       <em>Remove App</em> &rsaquo; <em>Delete App</em>).</li>
 </ul>
 
-<p><strong>On our server</strong>, if you created an account: open the Account screen in the game
-and choose <em>“Delete this account”</em>. It asks twice, and then removes the account, the backup
-copy of your save, your friend and invite codes and every friendship attached to it. Nothing is kept, and it
-cannot be undone by you or by us.</p>
+<p><strong>On our server</strong>, if you created an account: open the <em>Account</em> screen in the
+game (tap your level bar, then the settings button, then <em>Open</em> under <em>Account</em>) and
+choose
+<em>“Delete this account”</em>. It asks twice, and then removes the account, the backup copy of your
+save and any earlier copies still being kept, your friend and invite codes, your friendships and
+requests, pending rewards, your purchase fingerprints and the link between you and the gift codes
+you redeemed, transfer codes, the record of a phone your account moved from, and the country and
+request record. It happens straight away and cannot be
+undone, by you or by us. Four things are not removed: the number of times each gift code has been
+used, which no longer points to you or your account; a purchase that has already passed to another
+account, which stays recorded with that account without pointing to yours; the usage counts, which
+are not linked to your account (section&nbsp;1); and, if someone joined with your invite code, the
+old random player identifier recorded as the person who invited them.</p>
+
+<p><strong>What deleting the account does not do:</strong></p>
+<ul>
+  <li>it does not cancel a subscription still running in your store account (section&nbsp;6);</li>
+  <li>it does not reach the backup copies of our database that Cloudflare keeps for up to 30 days;
+      after that time your data is gone from them too.</li>
+</ul>
 
 <p>Deleting the app alone does not delete the account, because the account is the thing that was
 meant to outlive the app. Use the in-game button for that.</p>
 
 <p><strong>Without the app</strong> (a lost phone, or the game already uninstalled): email
-<a href="mailto:paquettstudio@gmail.com?subject=Delete%20my%20Abyss%20Angler%20account">paquettstudio@gmail.com</a>
-with the subject <em>“Delete my Abyss Angler account”</em> and your captain name or friend code. We
-delete the same things the button does — the account, the backup copy of your save, your friend
-code and your friendships — keep nothing, and reply once it is done.</p>
+<a href="mailto:paquettstudio@gmail.com?subject=Delete%20my%20Abyss%20Angler%20account">paquettstudio@gmail.com</a> with the subject <em>“Delete my Abyss
+Angler account”</em> and your captain name or friend code. If you have neither, say so in the email
+and tell us roughly your level and depth. We delete the same things the
+button does within 30 days and reply
+once it is done.</p>
 
-<p>For data processed by the advertising partner, see their policy linked in section&nbsp;4. For
-purchases, see section&nbsp;5 — Apple and Google keep their own records of what you paid, and we
-cannot delete those.</p>
+<p>For data processed by the advertising partner, see the policy linked in section&nbsp;4. Apple and
+Google keep their own records of what you paid (section&nbsp;6), and we cannot delete those.</p>
 
 <h2>4. Third parties and advertising</h2>
-<p><strong>Apart from the advertising partner described below, no third-party tracking software
-is built into either version.</strong> There is no Google Analytics, no Firebase, no Facebook SDK,
-no attribution or install-tracking service and no social media plugin. The usage counts in section&nbsp;1 are our own, they go to our
-own server, and nobody else receives them.</p>
+<p>Apart from the advertising and store software described here, <strong>no third-party tracking
+software is built into the game</strong>. There is no Google Analytics, no Firebase, no Facebook SDK
+and no separate attribution or install-tracking service. The usage counts in section&nbsp;1 are our
+own, they go to our own server, and we give them to no one else.</p>
 
-<p><strong>Both versions</strong> (from version 2.0 on Google Play) show optional <em>reward adverts</em> — short videos
-you can choose to watch in exchange for an in-game bonus. They are served by
-<strong>Unity LevelPlay</strong> (ironSource, a Unity company) and the advertising networks it
-mediates. You are never required to watch one; every advert in the game sits behind a clearly
+<h3>Adverts</h3>
+
+<p>Both versions show optional <em>reward adverts</em> — short videos you can choose to watch in
+exchange for an in-game bonus. They are served by <strong>Unity LevelPlay</strong> (ironSource, a
+Unity company); the advertising networks included in the game are <strong>ironSource</strong> and
+<strong>Unity Ads</strong>. You are never required to watch an advert, and each one sits behind a
 labelled button. To keep an advert ready, the game contacts the advertising service in the
-background while you play.</p>
+background while you play. Some purchases give you the reward without the advert.</p>
+
+<p>These are the places that can offer a reward advert:</p>
+<table>
+  <tr><th>Placement</th><th>What you get</th></tr>
+  <tr><td><code>Sell_Double</code></td><td>Double the coins from a sale</td></tr>
+  <tr><td><code>Idle_Double</code></td><td>Double what your crew earned while you were away</td></tr>
+  <tr><td><code>Speed_Up</code></td><td>A shorter wait on a timer, or a little extra energy on the island</td></tr>
+  <tr><td><code>Calendar_Catchup</code></td><td>Recover a missed calendar day</td></tr>
+  <tr><td><code>Calendar_Double</code></td><td>The day’s calendar reward once more</td></tr>
+  <tr><td><code>Shop_Pearls</code></td><td>Free Black Pearls in the shop</td></tr>
+  <tr><td><code>Shop_Coins</code></td><td>Free coins in the shop</td></tr>
+  <tr><td><code>Moment_Offer</code></td><td>A few Black Pearls from an occasional offer card</td></tr>
+  <tr><td><code>Orders_Reroll</code></td><td>New orders at the island’s Trading Post</td></tr>
+  <tr><td><code>Island_Chest</code></td><td>Open a buried chest on the island without a key</td></tr>
+</table>
+<p>Which button you used is recorded in our usage counts (section&nbsp;1). The placement name is
+passed to LevelPlay only when our server settings ask for it.</p>
+
 <p>When an advert is loaded or shown, the advertising partner processes information such as:</p>
 <ul>
   <li>your IP address, and the approximate region derived from it;</li>
@@ -208,84 +320,144 @@ background while you play.</p>
   <li>advert events — which advert was shown, whether it was watched to the end.</li>
 </ul>
 <p>This is used to serve and measure adverts and to prevent fraud. It is their processing, under
-their policy: see
-<a href="https://unity.com/legal/privacy-policy">Unity's privacy policy</a>.</p>
-<p><strong>Personalised adverts are your choice.</strong> The first time you play, the game asks
-you once whether adverts may be personalised, with two equal buttons, <em>Yes</em> and
-<em>No</em>. No advert is requested before you answer. Your answer is passed to our partner before
-it starts: <em>No</em> means we tell it that you have not given consent under the GDPR and that
-your information must not be sold or shared under the CCPA, so adverts are chosen without a profile
-of you. You can change your answer at any time in <em>Settings&nbsp;› Privacy&nbsp;› Personalised
-adverts</em>. On Android you can also reset or delete your advertising ID in the phone’s own
-settings (<em>Settings&nbsp;› Privacy&nbsp;› Ads</em>, or <em>Google&nbsp;› Ads</em> on some
-phones).</p>
-<p><strong>App Tracking Transparency (iOS):</strong> on iOS, personalisation also needs Apple’s
-permission. If you answer <em>Yes</em> to the game’s question, Apple’s own Tracking prompt follows —
-Apple shows that question, not us. If you answer <em>No</em>, the game does not show Apple’s prompt
-at all, and iOS withholds the advertising identifier from our partner.</p>
+their policy: see <a href="https://unity.com/legal/privacy-policy">Unity’s privacy policy</a>. The
+game passes no account details to the advertising partner.</p>
+
+<p><strong>Personalised adverts are your choice.</strong> No advert is requested before you have
+answered.</p>
+<ul>
+  <li><strong>Android</strong>: the first time you play, the game asks once whether adverts may be
+      personalised, with two equal buttons, <em>Yes</em> and <em>No</em>. You can also reset or
+      delete your advertising ID in the phone’s own settings (<em>Settings&nbsp;› Privacy&nbsp;›
+      Ads</em>, or <em>Google&nbsp;› Ads</em> on some phones).</li>
+  <li><strong>iOS</strong>: the game shows a short explanation with a <em>Continue</em> button,
+      followed by Apple’s own App Tracking Transparency question. Your answer to Apple is what the
+      game uses. You can change it in <em>iOS Settings › Privacy &amp; Security › Tracking</em>;
+      without that permission iOS withholds the advertising identifier.</li>
+</ul>
+<p>The answer is passed to our partner before its software starts: <em>no</em> means we tell it
+that you have not given consent under the GDPR and that your information must not be sold or shared
+under the CCPA, so adverts are chosen without a profile of you. You can change the game’s setting at
+any time in <em>Settings&nbsp;› Privacy&nbsp;› Personalised adverts</em>. The setting is kept on your
+phone and is not sent to us.</p>
 
 <p><strong>Saying no changes nothing about the game.</strong> You get the same features, the same
-rewards and the same number of adverts; they are simply chosen without knowing anything about you.
-You can change your answer at any time in the game’s Settings, and on iOS also in <em>iOS
-Settings › Privacy &amp; Security › Tracking</em>. Your answer is kept on your phone; it is not
-sent to us.</p>
-<p>The game is built with the Unity engine. Unity Analytics and Unity Crash Reporting are
-disabled in both versions. Unity's In-App Purchasing component is used to talk to the Apple and
-Google stores — see section&nbsp;6.</p>
+rewards and the same number of adverts; they are simply chosen without knowing anything about
+you.</p>
+
+<p>The game is built with the Unity engine. Unity Analytics and Unity Crash Reporting are disabled.
+Unity’s In-App Purchasing component is used to talk to the Apple and Google stores — see
+section&nbsp;6.</p>
+
+<h3>Store ratings</h3>
+
+<p>After a nice moment, and only for players who have played on several different days, the game may
+ask <strong>Apple</strong>’s or <strong>Google</strong>’s own rating window to appear (on Android,
+through Google Play’s in-app review library). The store decides whether to show it. It is the store’s
+window: what you tap or write there goes to the store, not to us, and the game is not told whether you
+rated it (a public review can be read by anyone in the store, us included). The game only remembers
+when it last asked, as part of your save, and, if usage counts are on, counts once that it asked. It
+asks at most once per version of the game.</p>
 
 <h2>5. Our server</h2>
-<p>The account features in section&nbsp;1 and the usage counts both run on
+<p>The account features, the saved copies, the game settings and the usage counts run on
 <strong>Cloudflare Workers</strong> with a <strong>Cloudflare D1</strong> database, acting as our
-processor. Requests reach it over HTTPS. Servers are located in the United States and the European
-Union, and Cloudflare transfers data under the European Commission’s standard contractual
-clauses.</p>
+processor. Requests reach it over HTTPS. Cloudflare runs our server on its worldwide network,
+usually in the data centre closest to you, and stores our database in
+Cloudflare’s Western Europe region.
+Cloudflare transfers data under the European Commission’s standard contractual clauses.</p>
 
 <p><strong>We do not store your IP address in our database.</strong> Cloudflare sees it in order to
-deliver the request, as any web host does, and keeps its own short-lived logs. From it we keep one
-thing: the <strong>two-letter country code</strong> of an account, so we know which regions the
-game is played in. Not the city, not the address, not the coordinates.</p>
+deliver the request, as any web host does, and keeps its own logs (section&nbsp;7). What we keep
+from it is a <strong>two-letter country code</strong>, stored with your account and with the random
+identifier used for the usage counts. Not the city, not the address, not the coordinates.</p>
 
-<p>The usage counts are stored separately from accounts, under the random identifier described in
-section&nbsp;1. Nothing joins the two tables — there is no column that could.</p>
+<p>The usage counts are stored separately from accounts. Our database has nothing that joins the
+two.</p>
 
-<p><strong>We do not sell, rent or share this data with anyone.</strong> It exists for two purposes:
-giving you your progress back, and telling us which parts of the game to fix.</p>
+<p><strong>We do not sell or rent this data, and we do not share it for anyone else’s
+purposes.</strong> We use it to give you your progress back, to run the friends features, and to
+find out which parts of the game to fix.</p>
 
 <h2>6. Payments</h2>
-<p>Abyss Angler offers optional in-app purchases: packs of Black Pearls, a Starter Kit, a season
-pass and a monthly VIP subscription. Everything they contain can also be earned by playing;
-they buy time, not access. Where a version of the game does not offer them, the store simply shows
-them as unavailable and nothing changes for you.</p>
+<p>Abyss Angler offers optional in-app purchases: packs of Black Pearls, packs of coins, a Starter
+Kit, the season pass, a first-purchase offer, a permanent <em>Skip Ads Forever</em> upgrade, a
+30-day Captain’s Card, a Pearl Bank, chests with fixed contents and an island pack. You see what you
+will receive before you pay. A product your store does not offer cannot be bought.</p>
+
+<p>A monthly VIP subscription offered by earlier versions is no longer sold. A subscription that is
+still active renews until you cancel it in your store account (on iOS: Settings &rsaquo; your name
+&rsaquo; Subscriptions; on Android: Google Play &rsaquo; Payments &amp; subscriptions &rsaquo;
+Subscriptions), and cancelling is as easy as subscribing.</p>
 
 <p><strong>We never see your payment details.</strong> The purchase is made with
 <strong>Apple</strong> or <strong>Google</strong>, using the payment method already on your store
-account. They take the money, they issue the receipt, and they tell the game only that a specific
-product was bought. No card number, billing address or bank detail ever reaches us or is stored by
-us.</p>
+account. They take the money, they issue the receipt, and they tell the game which product was
+bought, with a transaction reference. No card number, billing address or bank detail ever reaches
+us. The game keeps its own record of your purchases (section&nbsp;2), which is part of your backup
+copy if you have an account, and the usage counts note purchase steps as described in
+section&nbsp;1.</p>
 
-<p>The VIP subscription renews automatically until you cancel it. You cancel it in your own store
-account — Settings &rsaquo; your name &rsaquo; Subscriptions on iOS — and cancelling is as easy as
-subscribing. Refunds are handled by Apple and Google under their own policies, not by us.</p>
+<p>If you have an account, our server reads the transaction references recorded in your backup. For
+the purchases made under that account, or before you had one, it keeps a one-way fingerprint of each
+reference with the account that holds it. When you choose between two saves and one of them has
+purchases made outside the account you are keeping, the game may send our server those references to
+ask whether they can be added to it.</p>
 
-<p>Watching a reward advert never costs anything, and nothing in the game requires a purchase.</p>
+<p>Refunds are handled by Apple and Google under their own policies, not by us. Watching a reward
+advert never costs anything, and nothing in the game requires a purchase.</p>
 
-<h2>7. Children</h2>
+<h2>7. How long we keep it</h2>
+<table>
+  <tr><th>What</th><th>How long</th></tr>
+  <tr><td>Your account and its summary</td>
+      <td>Until you delete the account. We do not remove accounts for being unused.</td></tr>
+  <tr><td>Backup copy of your save</td>
+      <td>Replaced by each new copy; removed when you delete the account</td></tr>
+  <tr><td>Earlier copies set aside (section&nbsp;1)</td>
+      <td>Up to 30 days, at most 10 for each account; erased the next time the server receives a
+      backup or an earlier copy from any player after that, or sooner if you delete the
+      account</td></tr>
+  <tr><td>The hash of the key of a phone your account moved from</td>
+      <td>Until the account moves back to that phone, or you delete the account</td></tr>
+  <tr><td>Fingerprints of your purchases</td>
+      <td>Until you delete the account; for a purchase that has passed to another account, until that
+      account is deleted</td></tr>
+  <tr><td>The fact that a gift code was used, with nothing pointing to you</td>
+      <td>Kept after you delete the account</td></tr>
+  <tr><td>Transfer codes</td><td>Usable for one hour</td></tr>
+  <tr><td>Usage counts and the country recorded with them</td>
+      <td>No fixed end date</td></tr>
+  <tr><td>Server logs kept by Cloudflare</td>
+      <td>Short-lived; the period is set by Cloudflare</td></tr>
+  <tr><td>Database backups kept by Cloudflare</td>
+      <td>Up to 30 days</td></tr>
+  <tr><td>Emails you send us</td>
+      <td>No fixed end date; we delete an email when you ask us to</td></tr>
+</table>
+
+<h2>8. Reminders (Android)</h2>
+<p>On Android the game can show local notifications that remind you to come back. They are scheduled
+by the game on your phone; nothing in them is sent to us, and the game uses no push-notification
+service. On recent versions of Android the game asks for permission once, after the tutorial, and
+you can turn the notifications off in your phone’s settings. The iPhone version sends none.</p>
+
+<h2>9. Children</h2>
 <p>Abyss Angler is <strong>not directed at children under 13</strong>, and we do not knowingly
 collect personal information from a child. We ask for no age, no email and no name beyond a captain
 nickname you type yourself, so we have no way to identify a child — and we would rather keep it
 that way than build one. The advertising configuration declares the game as not directed to
 children.</p>
 
-<p>The game contains <strong>no chat</strong> and no way to send another player free text. The only
-social features are a friend code and an invite code you choose to share, which let the people
-you add see your captain name, portrait and a summary of your play. Gifts between friends are switched off in the
-current version.</p>
+<p>The game contains <strong>no chat or messaging</strong>. The only text you type that another
+player can see is your captain name. The social features are a friend code and an invite code you
+choose to share. Gifts between friends are switched off in the current version.</p>
 
 <p>If you believe a child has created an account in the game, write to the address in
-section&nbsp;9 and we will delete it. No proof of identity will be demanded for a deletion
+section&nbsp;11 and we will delete it. No proof of identity will be demanded for a deletion
 request.</p>
 
-<h2>8. Changes to this policy</h2>
+<h2>10. Changes to this policy</h2>
 <p>This policy is updated <em>before</em> a change reaches you, not after, and the date at the top
 of this page changes with it. Material changes are also described in the update notes on the
 relevant store.</p>
@@ -300,15 +472,84 @@ relevant store.</p>
   <li><strong>Gifts between friends</strong> — small fixed in-game gifts, no free text.</li>
 </ul>
 
-<p>None of these is active yet. Each one will appear on this page before it appears in the game.</p>
+<p>Each will appear on this page before it appears in the game.</p>
 
-<h2>9. Contact</h2>
+<h2>11. Contact</h2>
 <p>Questions about this policy can be sent to
-<a href="mailto:paquettstudio@gmail.com">paquettstudio@gmail.com</a>. We aim to reply within a
-few days.</p>
+<a href="mailto:paquettstudio@gmail.com">paquettstudio@gmail.com</a>. We aim to reply within a few days.</p>
+
+<h2 id="basis">12. Why we may use your information</h2>
+<p>The law (the UK GDPR and, for players in the European Union, the EU GDPR) lets us use information
+about you only if there is a lawful reason. These are ours, for what this policy describes:</p>
+<table>
+  <tr><th>What</th><th>Why we use it</th><th>Lawful reason</th></tr>
+  <tr><td>The request for game settings and the time, with the IP address our host sees to answer it
+      (section&nbsp;1)</td>
+      <td>To give you the right prices and events, and to keep waiting times in the game fair</td>
+      <td>Our legitimate interests in running the game properly</td></tr>
+  <tr><td>Usage counts under a random identifier, and the country recorded with them (section&nbsp;1)</td>
+      <td>To find out which parts of the game work and where people get stuck</td>
+      <td>Our legitimate interests in improving the game. You can object at any time by switching
+      <em>Usage statistics</em> off in Settings</td></tr>
+  <tr><td>Your account, friends, captain name, portrait and the summaries of your play and your island
+      (section&nbsp;1)</td>
+      <td>To give you the account and friends features you asked for</td>
+      <td>Needed to provide the feature you ask for (performance of our agreement with you, the Terms
+      of Use)</td></tr>
+  <tr><td>The saved copy of your progress, and the earlier copies set aside for up to 30&nbsp;days
+      (section&nbsp;1)</td>
+      <td>To give your progress back on a new phone, and so that a mistake can be undone</td>
+      <td>Needed to provide the feature you ask for; for the earlier copies, our legitimate interests
+      in protecting your progress from a mistake</td></tr>
+  <tr><td>One-way fingerprints of purchase references, with the account that holds them (section&nbsp;6)</td>
+      <td>So that one purchase cannot be given to two accounts</td>
+      <td>Our legitimate interests in keeping purchases and progress correct</td></tr>
+  <tr><td>Personalised reward adverts (section&nbsp;4)</td>
+      <td>To choose adverts using information about you</td>
+      <td>Your consent, which you give when the game asks and can withdraw in <em>Settings&nbsp;›
+      Privacy&nbsp;› Personalised adverts</em>. Adverts chosen without a profile of you rest on our
+      legitimate interests in paying for the game; the advertising partner’s own use of the
+      information is under its own policy</td></tr>
+  <tr><td>Server logs kept by our host (section&nbsp;5)</td>
+      <td>To deliver requests and keep the service secure</td>
+      <td>Our legitimate interests (and our host’s)</td></tr>
+  <tr><td>Emails you send us (section&nbsp;11)</td>
+      <td>To answer you, and to carry out a request to delete or to see your data</td>
+      <td>Our legitimate interests in answering you, and our legal duty to deal with your requests
+      about your information</td></tr>
+</table>
+<p>Where we rely on legitimate interests, we have weighed them against your interests and rights.</p>
+
+<h2 id="rights">13. Your rights, and how to complain</h2>
+<p>You have the right to:</p>
+<ul>
+  <li><strong>know and see</strong> what we hold about you (access);</li>
+  <li><strong>have it corrected</strong> if it is wrong (rectification) — you can change your captain
+      name and portrait in the game yourself;</li>
+  <li><strong>have it deleted</strong> (erasure) — section&nbsp;3 says how, in the game or by email,
+      and what that does not reach;</li>
+  <li><strong>restrict</strong> how we use it, while a question about it is being settled;</li>
+  <li><strong>object</strong> to our use of it where we rely on legitimate interests — for the usage
+      counts, the <em>Usage statistics</em> switch in Settings does this at once;</li>
+  <li><strong>take it with you</strong> (portability): receive the information you gave us, in a
+      common format;</li>
+  <li><strong>withdraw your consent</strong> at any time where we rely on it — for personalised adverts,
+      in <em>Settings&nbsp;› Privacy&nbsp;› Personalised adverts</em>. Withdrawing does not affect what
+      was done before.</li>
+</ul>
+<p>To use any of these, write to the address in section&nbsp;11 with your captain name or friend code, so
+that we can find your account. For a request to delete we ask for nothing more (section&nbsp;3); before
+we show or give you a copy of what an account holds we may ask you something to be sure it is yours.
+Usage counts are kept under
+a random identifier that we cannot link back to you, so we cannot show, correct or give you back the
+counts themselves; the switch in Settings stops them. We will reply within the time the law gives us.</p>
+<p>If you are unhappy with how we have used your information, please tell us first, and you also
+have the right to complain to the data protection authority: in the United Kingdom, the
+<strong>Information Commissioner’s Office (ICO)</strong>, <a href="https://ico.org.uk">ico.org.uk</a>;
+or the authority in the country where you live or work.</p>
 
 <footer>
-  Abyss Angler is developed and published by Paquett Studio.<br>
+  Abyss Angler is developed and published by PAQUETT STUDIO LTD.<br>
   This policy applies to the Google Play and App Store releases of the game and to no other product.
 </footer>
 
